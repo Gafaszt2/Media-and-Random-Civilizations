@@ -33,7 +33,7 @@
 },
 {
 		"name": "Zapdos",
-		"innerColor": [196, 145, 4],
+		"innerColor": [133, 105, 24],
 		"outerColor": [255, 255, 255],
 		"prerequisites": ["Wild Pokémon Capture III"],
 		"unitTypes": ["Trainer"],
@@ -143,7 +143,7 @@
 },
 {
 		"name": "Pikachu",
-		"innerColor": [196, 145, 4],
+		"innerColor": [133, 105, 24],
 		"outerColor": [255, 255, 255],
 		"prerequisites": ["Wild Pokémon Capture I"],
 		"unitTypes": ["Trainer"],

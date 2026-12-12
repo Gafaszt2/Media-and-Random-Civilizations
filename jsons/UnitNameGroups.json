@@ -1,0 +1,30 @@
+[
+    {
+        "name": "General",
+        "unitNames": ["Archaon","Franklin John Rock","Han Solo","Hua Mulan","Iroh","Jinjur","John Connor","Joseph Colton","Kratos","Lando Calrissian","Leo Cristophe","Macbeth","Obi-Wan Kenobi","Princess Leia","Roy Mustang","Thunderbolt Ross","Xena"]
+    },
+    {
+        "name": "Admiral",
+        "unitNames": ["Jaina Proudmoore","Sakazuki","Stannis Baratheon","Zhao"]
+    },
+    {
+        "name": "Artist",
+        "unitNames": ["Alicia Masters","Bereet","Johann Dieter Wassmann","Peeta Mellark","Squidward Tentacles"]
+    },
+    {
+        "name": "Merchant",
+        "unitNames": ["Hober Mallow","Norman Osborn","Once-ler","Patches","Peter Weyland","Phil Cassidy","The Merchant","Tony Stark","Torneko"]
+    },
+    { 
+        "name": "Engineer",
+        "unitNames": ["Bulma","Cid","Emmett Brown","Henry Wu","Hiro Okamura","Isaac Clarke","Jimmy Neutron","Montgomery Scott","Norma Cenva","Otacon","Professor Calculus","Professor Charles Xavier","Q","Sam Beckett","Sokka","Ted Kord","Winslow Schott"]
+    },
+    {
+        "name": "Scientist",
+        "unitNames": ["Abraham Van Helsing","Bram Velsing","Bruce Banner","Catherine Halsey","Doc Savage","Dr. Henry Jekyll","Dr. Light","Dr. Vegapunk","Flint Lockwood","Gordon Freeman","Hank Pym","Kowalski","Martin DuBois","Miles Tails Prower","Niles Caulder","Ray Palmer","Rick Sanchez","Sandy Cheeks","Sheldon Cooper","The Doctor","Victor Frankenstein"]
+    },
+    {
+        "name": "Prophet",
+        "unitNames": ["Confessor Cromwell","Dr. Khalid Nassour","Hisako Yao","J. R. Bob Dobbs","Kahless","Merlin","Michael Altman","Mother Abagail","The Lamb","The Oracle"] // The original has no Great Prophet names, but we leave it here to enable mod support
+    }
+]

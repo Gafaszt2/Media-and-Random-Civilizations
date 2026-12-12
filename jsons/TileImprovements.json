@@ -1,5 +1,17 @@
 [ 
 	{
+		"name": "Marui",
+        "uniqueTo": "Na'vi",
+		"culture": 2,
+		"faith": 1,
+		"terrainsCanBeBuiltOn": ["Coast","Jungle","Forest"],
+		"turnsToBuild": 7,
+		"techRequired": "Construction",
+		"uniques": ["[+1 Faith] <after discovering [Theology]>","[+2 Faith] <after adopting [Piety Complete]>","Gives a defensive bonus of [+15]% <after adopting [Honor Complete]>",
+            "Pillaging this improvement yields approximately [+10 Gold]"],
+		"shortcutKey": "F"
+	},
+	{
 		"name": "Yellow Brick Road",
                 "uniqueTo": "Land of Oz",
 		"terrainsCanBeBuiltOn": ["Land"],

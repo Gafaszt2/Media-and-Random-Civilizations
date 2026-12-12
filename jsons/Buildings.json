@@ -1,5 +1,17 @@
 [
 	{
+		"name": "Wayne Enterprises",
+		"uniqueTo": "Gotham City",
+        "replaces": "Stock Exchange",
+		"gold": 3,
+		"science": 2,
+		"percentStatBonus": {"gold": 33},
+		"specialistSlots": {"Merchant": 2, "Scientist": 1},
+		"hurryCostModifier": 15,
+		"requiredBuilding": "Bank",
+		"requiredTech": "Electricity"
+	},
+	{
 		"name": "Warehouse",
 		"uniqueTo": "Ohio",
         "replaces": "Granary",

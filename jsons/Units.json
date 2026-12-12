@@ -1,5 +1,25 @@
 [
 	{
+		"name": "Ikranä Maktoyu",
+        "uniqueTo": "Na'vi",
+		"unitType": "Helicopter",
+		"movement": 3,
+		"strength": 16,
+		"requiredTech": "Horseback Riding",
+		"uniques": ["[+15]% Strength <when fighting in [Hill] tiles>"],
+		"cost": 90
+	},
+	{
+		"name": "Robin",
+        "uniqueTo": "Gotham City",
+		"unitType": "Scout",
+		"movement": 2,
+		"strength": 60,
+		"requiredTech": "Plastics",
+		"uniques": ["May capture killed [Wounded] units <with [90]% chance>","Invisible to non-adjacent units","Unable to capture cities","Before engaging in combat performs an extra ranged attack with [60]% of melee combat strength"],
+		"cost": 300
+	},
+	{
 		"name": "Trimming",
 		"replaces": "Worker",
         "uniqueTo": "The Cult",
@@ -29,7 +49,7 @@
 		"uniques": [
             "Empire enters a [8]-turn Golden Age <by consuming this unit>",
 			"Can instantly construct a [Mine] improvement <by consuming this unit>",
-			"Can instantly construct a [Quarry] improvement <by consuming this unit>",
+			"Can instantly construct a [Farm] improvement <by consuming this unit>",
 			"Can instantly construct a [Plantation] improvement <by consuming this unit>",
             "Can instantly construct a [Landmark] improvement <by consuming this unit>",
             "Is part of Great Person group [Great Person]",
